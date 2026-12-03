@@ -1,6 +1,6 @@
 # Hi, I'm Badrujama 👋
 
-I'm a Computer Science student in London. I enjoy building web applications and learning how the frontend, API and database fit together.
+I'm a Computer Science student in London.
 
 ## What I work with
 
